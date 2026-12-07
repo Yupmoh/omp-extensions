@@ -1,10 +1,14 @@
 {
 	"name": "omp-extensions",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"private": true,
 	"description": "Moh's omp extensions, shared across machines",
 	"type": "module",
 	"omp": {
-		"extensions": ["./extensions/litellm-effort-ladders.ts", "./extensions/image-payload-guard.ts"]
+		"extensions": [
+			"./extensions/litellm-effort-ladders.ts",
+			"./extensions/image-payload-guard.ts",
+			"./extensions/litellm-tool-cache-control.ts"
+		]
 	}
 }
