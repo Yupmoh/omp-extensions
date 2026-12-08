@@ -2,7 +2,7 @@
 // (HTTP 413 request_too_large, "Request exceeds the maximum size").
 //
 // Why: omp's images.autoResize only covers omp's own inputs (read, @file, paste,
-// CLI args). Images returned by host/MCP tools, e.g. Paseo browser_screenshot
+// CLI args). Images returned by host/MCP tools, e.g. browser screenshots
 // (3200x2000 PNG at 2x DPR, 1.3-5.6 MB each), enter history at full size. About
 // a dozen of them exceed the cap, and omp deliberately skips token compaction for
 // a payload 413, so the session stays stuck until the images are removed.
